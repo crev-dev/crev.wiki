@@ -8,9 +8,9 @@ Every Crev user is supposed to create one (or more) *Proof Repository* for thems
 
 Just like any other git repository.
 
-If you're a github user, go to https://github.com/new , enter `crev-proofs` as *Repository name*, and click *Create repository* button. Congratulations.
+If you're a github user, just [fork a template](https://github.com/crev-dev/crev-proofs/fork). Other users can fork it manually or create a new, empty (but initialized) git repository.
 
-Now you can use its URL in `cargo crev new id --url <url>` to created CrevId associated with that Proof Repository.
+Now you can use your repo URL in `cargo crev new id --url <url>` to created CrevId associated with that Proof Repository.
 
 ## How can I use *Proof Repositories*
 
