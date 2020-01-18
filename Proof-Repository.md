@@ -17,7 +17,7 @@ Now you can use your repo URL in `cargo crev new id --url <url>` to created Crev
 If you're using `cargo crev`:
 
 ```
-cargo crev fetch url <https://repository_url>
+cargo crev repo fetch url <https://repository_url>
 ```
 
 will download the whole *Repository* to `crev's` local cache. Use `cargo crev fetch all` to periodically update all downloaded *Proof Repositories*
