@@ -1,27 +1,40 @@
+## What is *Crev*?
+
+Crev is a code review system. It allows anyone to review a project or a dependency, and share their review with others. It uses Web of Trust to discover more code reviews and to select trusted reviewers.
+
+Signed code reviews and information about other Crev users are called proofs.
+
 ## What is *Proof Repository*
 
-*Proof Repository* is just publicly available git repository where Crev users publish their reviews and other *proofs* (documents created by Crev implementation). This way other users can find and download them, and also fetch updates in the future.
+*Proof Repository* is a publicly available git repository where Crev users publish their reviews and other *proofs* (documents created by Crev implementation). This way other users can find and download them, and also fetch updates in the future.
 
 Every active Crev user is supposed to create one (or more) *Proof Repository* for themselves.
 
 ## How to create a *Proof Repository*
 
-Just like any other git repository.
+If you're a github user, just [fork a template](https://github.com/crev-dev/crev-proofs/fork). Other users can fork it manually or create a new, empty git repository.
 
-If you're a github user, just [fork a template](https://github.com/crev-dev/crev-proofs/fork). Other users can fork it manually or create a new, empty (but initialized) git repository.
+Then, create a new identity associated with your repository URL:
 
-Now you can use your repo URL in `cargo crev new id --url <url>` to created CrevId associated with that Proof Repository.
+```sh
+cargo install cargo-crev
+cargo crev new id --url #https://your_repository_url#
+cargo crev publish
+```
 
 ## How can I use *Proof Repositories*
 
-If you're using `cargo crev`:
-
-```
-cargo crev repo fetch url <https://repository_url>
+```sh
+cargo crev repo fetch url #https://someones_repository_url#
 ```
 
 will download the whole *Repository* to `crev's` local cache. Use `cargo crev fetch all` to periodically update all downloaded *Proof Repositories*
 
+If you know and trust owner of the repository, add it as trusted (this requires cargo-crev 0.17 or later):
+
+```sh
+cargo crev trust #https://someones_repository_url#
+```
 
 ## FAQ
 
