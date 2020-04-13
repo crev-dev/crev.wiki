@@ -12,7 +12,7 @@ Every active Crev user is supposed to create one (or more) *Proof Repository* fo
 
 ## How to create a *Proof Repository*
 
-If you're a github user, just [fork a template](https://github.com/crev-dev/crev-proofs/fork). Other users can fork it manually or create a new, empty git repository.
+If you're a GitHub user, [fork the template](https://github.com/crev-dev/crev-proofs/fork). Other users can fork it manually or create a new, empty git repository anywhere.
 
 Then, create a new identity associated with your repository URL:
 
