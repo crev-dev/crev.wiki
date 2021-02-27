@@ -22,6 +22,8 @@ cargo crev new id --url #https://your_repository_url#
 cargo crev publish
 ```
 
+The repository must be public and must use HTTPS. You can't use SSH or password-protected URLs here, because this defeats the purpose of globally sharing reviews. `cargo-crev` will still use SSH for *pushing* to this repository. *After* creating an ID with an HTTPS URL you can configure `git` to use a different URL for pushing with `cargo crev repo git remote set-url origin --push <url>`.
+
 ## How can I use *Proof Repositories*
 
 ```sh
