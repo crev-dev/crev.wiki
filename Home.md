@@ -1,1 +1,1 @@
-Welcome to the crev wiki!
+If you are looking for help and more information, please head to [cargo-crev github discussions](https://github.com/crev-dev/cargo-crev/discussions/).
